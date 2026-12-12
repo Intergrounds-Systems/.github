@@ -3,9 +3,9 @@
 
 # Intergrounds Systems
 
-**Software, Systems, Sustainability**
+**Software Engineering and Systems Modelling**
 
-An independent software studio exploring how resource, emissions and infrastructure data can inform the decisions that shape cities.
+An independent software studio: a place to build tools, languages and simulations in the open, and to learn how complex systems work.
 
 [intergrounds.com](https://intergrounds.com)
 </div>
